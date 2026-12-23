@@ -189,8 +189,8 @@ The API was tested in Postman with correct and incorrect requests. To check the 
 
 My first `npm start` failed because I ran it outside the project folder, where there is no `package.json`. The command has to be run from the project folder.
 
-At first it was not clear to me why the error handler must be the last one in `app.js`. I learned that Express runs middleware from top to bottom, and when an error happens it looks for an error handler only below that place. The `next()` function passes the request to the next middleware.
+The most difficult part for me was understanding how a request goes from the route to the controller and the model.
 
-The project has no frontend, so the endpoints were tested in Postman. It can send POST, PUT and DELETE requests with JSON and shows the status codes.
+I learned that middleware runs in order and that `next()` passes the request to the next function.
 
 Next, I would replace the JSON file with a database and add search by name. Now every change rewrites the whole file. This is slow with many profiles, and the file can be damaged if the server stops while writing. Because of MVC, I would mostly change only the model.
