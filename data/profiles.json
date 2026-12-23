@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Aruzhan Example",
+    "email": "aruzhan@example.com",
+    "professionalTitle": "Backend Developer",
+    "biography": "Builds REST APIs with Node.js and Express.",
+    "skills": [
+      "Node.js",
+      "Express"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Daniyar Example",
+    "email": "daniyar@example.com",
+    "professionalTitle": "UI/UX Designer",
+    "biography": "Designs interfaces for mobile and web products.",
+    "skills": [
+      "Figma"
+    ]
+  }
+]
