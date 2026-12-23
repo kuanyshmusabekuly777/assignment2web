@@ -184,3 +184,13 @@ Validation is done in middleware, so POST and PUT use the same checks and the co
 Profiles are stored in a JSON file. This is enough for a small project, but with many users it would be better to use a database.
 
 The API was tested in Postman with correct and incorrect requests. To check the 500 error, `profiles.json` was broken on purpose and then restored.
+
+## Final reflection
+
+My first `npm start` failed because I ran it outside the project folder, where there is no `package.json`. The command has to be run from the project folder.
+
+At first it was not clear to me why the error handler must be the last one in `app.js`. I learned that Express runs middleware from top to bottom, and when an error happens it looks for an error handler only below that place. The `next()` function passes the request to the next middleware.
+
+The project has no frontend, so the endpoints were tested in Postman. It can send POST, PUT and DELETE requests with JSON and shows the status codes.
+
+Next, I would replace the JSON file with a database and add search by name. Now every change rewrites the whole file. This is slow with many profiles, and the file can be damaged if the server stops while writing. Because of MVC, I would mostly change only the model.
