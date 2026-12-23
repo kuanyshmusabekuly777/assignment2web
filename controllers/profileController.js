@@ -1,6 +1,5 @@
 const Profile = require('../models/profileModel');
 
-// Take only the known fields, so a client cannot set "id" or add extra ones.
 function pickFields(body) {
   return {
     name: body.name.trim(),

@@ -16,7 +16,7 @@ function validateId(req, res, next) {
 }
 
 function validateProfile(req, res, next) {
-  const body = req.body || {}; // req.body is undefined when no JSON was sent
+  const body = req.body || {};
   const details = [];
 
   for (const field of REQUIRED_FIELDS) {

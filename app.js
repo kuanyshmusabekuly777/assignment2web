@@ -10,12 +10,10 @@ app.use(express.json());
 
 app.use('/api/profiles', profileRoutes);
 
-// No route matched: 404
 app.use((req, res) => {
   res.status(404).json({ error: `Route ${req.method} ${req.originalUrl} not found` });
 });
 
-// Centralized error handler. Express recognizes it by its four arguments.
 app.use((err, req, res, next) => {
   const status = err.status || 500;
 

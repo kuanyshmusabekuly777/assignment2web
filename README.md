@@ -1,7 +1,9 @@
 # Personal Portfolio Management System
 
-**Name:** Mussabekuly Kuanysh
 **Group:** SE-2511
+
+**Name:** Mussabekuly Kuanysh
+
 **Assignment 2:** Web Application Architecture with Express
 
 ## Objective
@@ -173,4 +175,12 @@ The repository also includes a collection with 14 valid and invalid requests tha
 
 ## Summary of the work process
 
-The work started with the project setup and the Express server in `app.js`. After that the routes, controller and model were written as separate modules. Validation was placed into middleware so that controllers receive only checked data. The error handler was placed last in `app.js` so that errors from every layer are returned in the same JSON format. The endpoints were then tested with valid and invalid requests.
+This project is a small REST API for portfolio profiles. The code is split into routes, a controller and a model, so each file has one job and it is easy to find where to change something.
+
+The order in `app.js` matters. The logger and `express.json()` come first, then the routes, then the 404 handler, and the error handler is last. If the error handler is placed before the routes, errors are no longer returned as JSON.
+
+Validation is done in middleware, so POST and PUT use the same checks and the controller only works with correct data.
+
+Profiles are stored in a JSON file. This is enough for a small project, but with many users it would be better to use a database.
+
+The API was tested in Postman with correct and incorrect requests. To check the 500 error, `profiles.json` was broken on purpose and then restored.
