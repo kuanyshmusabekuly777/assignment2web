@@ -15,6 +15,8 @@ A backend application on Node.js and Express.js that manages portfolio profiles 
 Requires Node.js 18 or newer.
 
 ```bash
+git clone https://github.com/kuanyshmusabekuly777/assignment2web.git
+cd assignment2web
 npm install
 npm start
 ```
@@ -24,7 +26,7 @@ The server runs on `http://localhost:3000`. `npm run dev` restarts it when the c
 ## Project structure
 
 ```
-portfolio-api/
+assignment2web/
 ├── app.js                          server setup, 404 handler, error handler
 ├── routes/profileRoutes.js         endpoints (express.Router)
 ├── controllers/profileController.js  request processing and responses
@@ -169,7 +171,11 @@ To reproduce the 500 response, replace the contents of `data/profiles.json` with
 
 ### Step 7. Test the endpoints using Postman
 
-The requests were sent in the Postman desktop app. The screenshots in steps 5 and 6 show the method, URL, status code and JSON response of each one.
+The requests were sent in the Postman desktop app. The screenshots in steps 5 and 6 show the method, URL, status code and JSON response of each one. The last check was a request with an invalid id.
+
+DELETE with an invalid id, `400 Bad Request`
+
+![Invalid id](screenshots/step7-invalid-id.png)
 
 The repository also includes a collection with 14 valid and invalid requests that check status codes and JSON responses. To run it, import `postman/portfolio-api.postman_collection.json` into Postman. The 500 case is tested manually as described in step 6.
 
